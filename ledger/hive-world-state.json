@@ -4,10 +4,10 @@
   "event_type": "WORLD_STATE_V1",
   "workflow_id": "world-update",
   "cycle_id": "C-510",
-  "updated_at": "2026-11-30T01:22:11.185Z",
+  "updated_at": "2026-11-30T10:24:30.200Z",
   "previous_ledger_shape": {
     "cycle_id": "C-510",
-    "updated_at": "2026-11-30T01:22:11.146Z",
+    "updated_at": "2026-11-30T10:24:30.151Z",
     "hive": {
       "active_event": {
         "id": "signal-fog",
@@ -48,7 +48,7 @@
       "tone": "warning",
       "summary": "Operator memory lanes are noisy; continuity is at risk.",
       "cycle_id": "C-510",
-      "updated_at": "2026-11-30T01:22:11.146Z"
+      "updated_at": "2026-11-30T10:24:30.151Z"
     },
     "active_quest": {
       "id": "restore-the-beacon",
@@ -80,7 +80,7 @@
         "mic_effect": "none_until_eligible"
       },
       "cycle_id": "C-510",
-      "updated_at": "2026-11-30T01:22:11.146Z",
+      "updated_at": "2026-11-30T10:24:30.151Z",
       "sentinel_id": "zeus"
     },
     "active_sentinel": {
@@ -101,7 +101,7 @@
         "gate_unsafe_actions"
       ],
       "cycle_id": "C-510",
-      "updated_at": "2026-11-30T01:22:11.146Z",
+      "updated_at": "2026-11-30T10:24:30.151Z",
       "display_name": "ZEUS",
       "voice": "Hold the line. We do not ship fog as truth.",
       "runtime_overlay": {
@@ -116,7 +116,7 @@
     "node_id": "mobius-hive",
     "event_type": "QUEST_SIGNAL_V1",
     "workflow_id": "world-update",
-    "generated_at": "2026-11-30T01:22:11.185Z",
+    "generated_at": "2026-11-30T10:24:30.200Z",
     "cycle": "C-510",
     "world_pressure": "elevated",
     "gi": 0.63,
@@ -144,7 +144,7 @@
       "tone": "warning",
       "summary": "Operator memory lanes are noisy; continuity is at risk.",
       "cycle_id": "C-510",
-      "updated_at": "2026-11-30T01:22:11.146Z"
+      "updated_at": "2026-11-30T10:24:30.151Z"
     },
     "active_quest": {
       "id": "restore-the-beacon",
@@ -176,7 +176,7 @@
         "mic_effect": "none_until_eligible"
       },
       "cycle_id": "C-510",
-      "updated_at": "2026-11-30T01:22:11.146Z",
+      "updated_at": "2026-11-30T10:24:30.151Z",
       "sentinel_id": "zeus"
     },
     "active_sentinel": {
@@ -197,7 +197,7 @@
         "gate_unsafe_actions"
       ],
       "cycle_id": "C-510",
-      "updated_at": "2026-11-30T01:22:11.146Z",
+      "updated_at": "2026-11-30T10:24:30.151Z",
       "display_name": "ZEUS",
       "voice": "Hold the line. We do not ship fog as truth.",
       "runtime_overlay": {
@@ -208,9 +208,9 @@
     },
     "recommendation": "Prioritize ZEUS verification and lane recovery before canon promotion.",
     "canon_rule": "HIVE may simulate world pressure and civic meaning. Canon still requires human merge.",
-    "source_hash": "244ce0eccaddf46c338578b1dec4ae9322d46398122c239a604f186a8a747f8f",
-    "idempotency_key": "mobius-hive:QUEST_SIGNAL_V1:C-510:244ce0eccaddf46c:world-update"
+    "source_hash": "f82314c6b739861d356c1b2f14a3cb23d08534c127921900b29465b408895d83",
+    "idempotency_key": "mobius-hive:QUEST_SIGNAL_V1:C-510:f82314c6b739861d:world-update"
   },
-  "source_hash": "28712c3cc1d39bb59a2f7ec36b8644ecd69a1a32cb5d63b9316a5917dcd07715",
-  "idempotency_key": "mobius-hive:WORLD_STATE_V1:C-510:28712c3cc1d39bb5:world-update"
+  "source_hash": "e2e207210212c1aa434ea27b11a91a67eb6d729423fdf7249bc4aaed9ac11f0d",
+  "idempotency_key": "mobius-hive:WORLD_STATE_V1:C-510:e2e207210212c1aa:world-update"
 }
