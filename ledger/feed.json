@@ -1,8 +1,8 @@
 {
   "node_id": "mobius-hive",
   "schema_version": 1,
-  "updated_at": "2026-12-03T13:28:26.404Z",
-  "cycle_id": "C-513",
+  "updated_at": "2026-12-04T08:20:56.543Z",
+  "cycle_id": "C-514",
   "lanes": {
     "world": {
       "status": "alarm",
