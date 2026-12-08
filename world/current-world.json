@@ -1,14 +1,14 @@
 {
-  "cycle": "C-517",
+  "cycle": "C-518",
   "zone": "castle",
   "world_mood": "fogged",
   "integrity": {
-    "gi": 0.766,
+    "gi": 0.83,
     "kv_status": "degraded",
     "source_mode": "kv_preferred"
   },
   "vault": {
-    "progress": 0.775,
+    "progress": 0.777,
     "fountain_status": "locked"
   },
   "active_events": [
