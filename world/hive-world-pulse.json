@@ -3,11 +3,11 @@
   "node_id": "mobius-hive",
   "event_type": "HIVE_WORLD_PULSE_V1",
   "workflow_id": "world-update",
-  "generated_at": "2026-12-17T20:29:15.602Z",
+  "generated_at": "2026-12-17T23:49:22.010Z",
   "cycle": "C-528",
   "current_cycle": {
     "cycle_id": "C-528",
-    "updated_at": "2026-12-17T20:29:15.565Z",
+    "updated_at": "2026-12-17T23:49:21.973Z",
     "rules_fired": [
       "kv_degraded"
     ],
@@ -17,7 +17,7 @@
     "signals": {
       "kv_status": "degraded",
       "gi": 0.75,
-      "vault_progress": 0.787
+      "vault_progress": 0.811
     },
     "ingest_health": {
       "terminal_snapshot": true,
@@ -36,7 +36,7 @@
       "source_mode": "kv_preferred"
     },
     "vault": {
-      "progress": 0.787,
+      "progress": 0.811,
       "fountain_status": "locked"
     },
     "active_events": [
@@ -72,7 +72,7 @@
       "tone": "warning",
       "summary": "Operator memory lanes are noisy; continuity is at risk.",
       "cycle_id": "C-528",
-      "updated_at": "2026-12-17T20:29:15.565Z"
+      "updated_at": "2026-12-17T23:49:21.973Z"
     },
     "active_quest": {
       "id": "restore-the-beacon",
@@ -104,7 +104,7 @@
         "mic_effect": "none_until_eligible"
       },
       "cycle_id": "C-528",
-      "updated_at": "2026-12-17T20:29:15.565Z",
+      "updated_at": "2026-12-17T23:49:21.973Z",
       "sentinel_id": "zeus"
     },
     "active_sentinel": {
@@ -125,7 +125,7 @@
         "gate_unsafe_actions"
       ],
       "cycle_id": "C-528",
-      "updated_at": "2026-12-17T20:29:15.565Z",
+      "updated_at": "2026-12-17T23:49:21.973Z",
       "display_name": "ZEUS",
       "voice": "Hold the line. We do not ship fog as truth.",
       "runtime_overlay": {
@@ -150,6 +150,6 @@
     "SUBSTRATE_MEMORY",
     "CIVIC_LEDGER_PROOF"
   ],
-  "source_hash": "b6fab0be0b0f4122d1d265b729be9ea8136f0c0839223c10256d824d19dbf344",
-  "idempotency_key": "mobius-hive:HIVE_WORLD_PULSE_V1:C-528:b6fab0be0b0f4122:world-update"
+  "source_hash": "82cd33fa30ee05e169c8dada7378788a22f9eca2b109923ef01c484587881228",
+  "idempotency_key": "mobius-hive:HIVE_WORLD_PULSE_V1:C-528:82cd33fa30ee05e1:world-update"
 }
