@@ -1,5 +1,5 @@
 /**
- * Mobius HIVE — baked world snapshot (cycle C-532, auto-baked by bake-snapshot.mjs).
+ * Mobius HIVE — baked world snapshot (cycle C-533, auto-baked by bake-snapshot.mjs).
  *
  * This is a frozen projection of the live `world/*.json` contracts in the
  * mobius-hive repo, embedded so the deployed game is fully self-contained.
@@ -7,19 +7,20 @@
  * try to fetch the live `world/current-world.json` and overlay it on top of
  * this snapshot — so the simulator stays accurate as the cycle advances.
  *
- * Re-baked: 2026-12-22T10:51:25.973Z
+ * Re-baked: 2026-12-22T17:53:14.005Z
  */
 
 export const WORLD_SNAPSHOT = {
-  cycle: "C-532",
-  updated_at: "2026-12-22T10:51:25.973Z",
+  cycle: "C-533",
+  updated_at: "2026-12-22T17:53:14.005Z",
   world_mood: "fogged",
   integrity: { gi: 0.63, kv_status: "degraded", source_mode: "kv_preferred" },
-  vault: { progress: 0.773, fountain_status: "locked" },
+  vault: { progress: 0.79, fountain_status: "locked" },
   active_events: ["signal-fog"],
   active_quests: ["restore-the-beacon"],
   active_sentinels: ["zeus","jade","hermes"],
   citizen_history: [],
+
 
 
 
