@@ -7,19 +7,20 @@
  * try to fetch the live `world/current-world.json` and overlay it on top of
  * this snapshot — so the simulator stays accurate as the cycle advances.
  *
- * Re-baked: 2026-12-23T17:21:19.930Z
+ * Re-baked: 2026-12-23T22:04:11.660Z
  */
 
 export const WORLD_SNAPSHOT = {
   cycle: "C-534",
-  updated_at: "2026-12-23T17:21:19.930Z",
+  updated_at: "2026-12-23T22:04:11.660Z",
   world_mood: "fogged",
-  integrity: { gi: 0.82, kv_status: "degraded", source_mode: "kv_preferred" },
-  vault: { progress: 0.777, fountain_status: "locked" },
+  integrity: { gi: 0.812, kv_status: "degraded", source_mode: "kv_preferred" },
+  vault: { progress: 0.8, fountain_status: "locked" },
   active_events: ["signal-fog"],
   active_quests: ["restore-the-beacon"],
   active_sentinels: ["zeus","jade","hermes"],
   citizen_history: [],
+
 
 
 
