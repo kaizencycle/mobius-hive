@@ -3,11 +3,11 @@
   "node_id": "mobius-hive",
   "event_type": "HIVE_WORLD_PULSE_V1",
   "workflow_id": "world-update",
-  "generated_at": "2026-12-24T21:52:26.742Z",
+  "generated_at": "2026-12-25T02:15:37.334Z",
   "cycle": "C-535",
   "current_cycle": {
     "cycle_id": "C-535",
-    "updated_at": "2026-12-24T21:52:26.690Z",
+    "updated_at": "2026-12-25T02:15:37.289Z",
     "rules_fired": [
       "kv_degraded"
     ],
@@ -16,8 +16,8 @@
     "active_sentinel_id": "zeus",
     "signals": {
       "kv_status": "degraded",
-      "gi": 0.78,
-      "vault_progress": 0.78
+      "gi": 0.768,
+      "vault_progress": 0.769
     },
     "ingest_health": {
       "terminal_snapshot": true,
@@ -31,12 +31,12 @@
     "zone": "castle",
     "world_mood": "fogged",
     "integrity": {
-      "gi": 0.78,
+      "gi": 0.768,
       "kv_status": "degraded",
       "source_mode": "kv_preferred"
     },
     "vault": {
-      "progress": 0.78,
+      "progress": 0.769,
       "fountain_status": "locked"
     },
     "active_events": [
@@ -72,7 +72,7 @@
       "tone": "warning",
       "summary": "Operator memory lanes are noisy; continuity is at risk.",
       "cycle_id": "C-535",
-      "updated_at": "2026-12-24T21:52:26.690Z"
+      "updated_at": "2026-12-25T02:15:37.289Z"
     },
     "active_quest": {
       "id": "restore-the-beacon",
@@ -104,7 +104,7 @@
         "mic_effect": "none_until_eligible"
       },
       "cycle_id": "C-535",
-      "updated_at": "2026-12-24T21:52:26.690Z",
+      "updated_at": "2026-12-25T02:15:37.289Z",
       "sentinel_id": "zeus"
     },
     "active_sentinel": {
@@ -125,7 +125,7 @@
         "gate_unsafe_actions"
       ],
       "cycle_id": "C-535",
-      "updated_at": "2026-12-24T21:52:26.690Z",
+      "updated_at": "2026-12-25T02:15:37.289Z",
       "display_name": "ZEUS",
       "voice": "Hold the line. We do not ship fog as truth.",
       "runtime_overlay": {
@@ -150,6 +150,6 @@
     "SUBSTRATE_MEMORY",
     "CIVIC_LEDGER_PROOF"
   ],
-  "source_hash": "fb4d9b34d0b5844b9cde98ea497eb8ff39db4abf517472b0379d3583b5cb8119",
-  "idempotency_key": "mobius-hive:HIVE_WORLD_PULSE_V1:C-535:fb4d9b34d0b5844b:world-update"
+  "source_hash": "2f6e27b07f1ef824ed21532bfdff7c908f8ee222de03cf6f706c10fac105bc33",
+  "idempotency_key": "mobius-hive:HIVE_WORLD_PULSE_V1:C-535:2f6e27b07f1ef824:world-update"
 }
