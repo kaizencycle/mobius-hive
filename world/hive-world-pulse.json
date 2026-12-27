@@ -3,11 +3,11 @@
   "node_id": "mobius-hive",
   "event_type": "HIVE_WORLD_PULSE_V1",
   "workflow_id": "world-update",
-  "generated_at": "2026-12-27T02:35:25.188Z",
-  "cycle": "C-537",
+  "generated_at": "2026-12-27T09:28:25.136Z",
+  "cycle": "C-538",
   "current_cycle": {
-    "cycle_id": "C-537",
-    "updated_at": "2026-12-27T02:35:25.153Z",
+    "cycle_id": "C-538",
+    "updated_at": "2026-12-27T09:28:25.097Z",
     "rules_fired": [
       "kv_degraded"
     ],
@@ -16,8 +16,8 @@
     "active_sentinel_id": "zeus",
     "signals": {
       "kv_status": "degraded",
-      "gi": 0.75,
-      "vault_progress": 0.792
+      "gi": 0.64,
+      "vault_progress": 0.752
     },
     "ingest_health": {
       "terminal_snapshot": true,
@@ -27,16 +27,16 @@
     }
   },
   "current_world": {
-    "cycle": "C-537",
+    "cycle": "C-538",
     "zone": "castle",
     "world_mood": "fogged",
     "integrity": {
-      "gi": 0.75,
+      "gi": 0.64,
       "kv_status": "degraded",
       "source_mode": "kv_preferred"
     },
     "vault": {
-      "progress": 0.792,
+      "progress": 0.752,
       "fountain_status": "locked"
     },
     "active_events": [
@@ -71,8 +71,8 @@
       },
       "tone": "warning",
       "summary": "Operator memory lanes are noisy; continuity is at risk.",
-      "cycle_id": "C-537",
-      "updated_at": "2026-12-27T02:35:25.153Z"
+      "cycle_id": "C-538",
+      "updated_at": "2026-12-27T09:28:25.097Z"
     },
     "active_quest": {
       "id": "restore-the-beacon",
@@ -103,8 +103,8 @@
         "vault_effect": "stability_credit",
         "mic_effect": "none_until_eligible"
       },
-      "cycle_id": "C-537",
-      "updated_at": "2026-12-27T02:35:25.153Z",
+      "cycle_id": "C-538",
+      "updated_at": "2026-12-27T09:28:25.097Z",
       "sentinel_id": "zeus"
     },
     "active_sentinel": {
@@ -124,8 +124,8 @@
         "open_integrity_quest",
         "gate_unsafe_actions"
       ],
-      "cycle_id": "C-537",
-      "updated_at": "2026-12-27T02:35:25.153Z",
+      "cycle_id": "C-538",
+      "updated_at": "2026-12-27T09:28:25.097Z",
       "display_name": "ZEUS",
       "voice": "Hold the line. We do not ship fog as truth.",
       "runtime_overlay": {
@@ -150,6 +150,6 @@
     "SUBSTRATE_MEMORY",
     "CIVIC_LEDGER_PROOF"
   ],
-  "source_hash": "81717713cd79033bbc326798e730fbf99db486054fe9b305d1d8d94be08cc605",
-  "idempotency_key": "mobius-hive:HIVE_WORLD_PULSE_V1:C-537:81717713cd79033b:world-update"
+  "source_hash": "340469f89543bc215b87f5044c148279df0680e0889d6456e5e27d37b4594e89",
+  "idempotency_key": "mobius-hive:HIVE_WORLD_PULSE_V1:C-538:340469f89543bc21:world-update"
 }
